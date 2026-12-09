@@ -1,99 +1,94 @@
 {
- "generated_at": "2026-12-08 17:00 PKT",
- "issue_day": "2026-12-07",
+ "generated_at": "2026-12-09 18:06 PKT",
+ "issue_day": "2026-12-08",
  "trained_through": "2026-09-30",
  "forecasts": [
   {
    "city": "Islamabad",
    "horizon": 1,
-   "date": "2026-12-08",
-   "pm25": 46.0,
+   "date": "2026-12-09",
+   "pm25": 49.1,
    "category": "Unhealthy for sensitive groups"
   },
   {
    "city": "Karachi",
    "horizon": 1,
-   "date": "2026-12-08",
-   "pm25": 37.1,
-   "category": "Unhealthy for sensitive groups"
+   "date": "2026-12-09",
+   "pm25": 31.3,
+   "category": "Moderate"
   },
   {
    "city": "Lahore",
    "horizon": 1,
-   "date": "2026-12-08",
-   "pm25": 103.8,
+   "date": "2026-12-09",
+   "pm25": 97.0,
    "category": "Unhealthy"
   },
   {
    "city": "Peshawar",
    "horizon": 1,
-   "date": "2026-12-08",
-   "pm25": 52.8,
-   "category": "Unhealthy for sensitive groups"
+   "date": "2026-12-09",
+   "pm25": 55.4,
+   "category": "Unhealthy"
   },
   {
    "city": "Islamabad",
    "horizon": 2,
-   "date": "2026-12-09",
-   "pm25": 51.4,
-   "category": "Unhealthy for sensitive groups"
+   "date": "2026-12-10",
+   "pm25": 58.5,
+   "category": "Unhealthy"
   },
   {
    "city": "Karachi",
    "horizon": 2,
-   "date": "2026-12-09",
-   "pm25": 37.7,
-   "category": "Unhealthy for sensitive groups"
+   "date": "2026-12-10",
+   "pm25": 29.9,
+   "category": "Moderate"
   },
   {
    "city": "Lahore",
    "horizon": 2,
-   "date": "2026-12-09",
-   "pm25": 104.2,
+   "date": "2026-12-10",
+   "pm25": 78.5,
    "category": "Unhealthy"
   },
   {
    "city": "Peshawar",
    "horizon": 2,
-   "date": "2026-12-09",
-   "pm25": 52.5,
-   "category": "Unhealthy for sensitive groups"
+   "date": "2026-12-10",
+   "pm25": 58.3,
+   "category": "Unhealthy"
   },
   {
    "city": "Islamabad",
    "horizon": 3,
-   "date": "2026-12-10",
-   "pm25": 44.8,
+   "date": "2026-12-11",
+   "pm25": 48.7,
    "category": "Unhealthy for sensitive groups"
   },
   {
    "city": "Karachi",
    "horizon": 3,
-   "date": "2026-12-10",
-   "pm25": 31.4,
+   "date": "2026-12-11",
+   "pm25": 26.9,
    "category": "Moderate"
   },
   {
    "city": "Lahore",
    "horizon": 3,
-   "date": "2026-12-10",
-   "pm25": 74.1,
+   "date": "2026-12-11",
+   "pm25": 90.3,
    "category": "Unhealthy"
   },
   {
    "city": "Peshawar",
    "horizon": 3,
-   "date": "2026-12-10",
-   "pm25": 57.3,
+   "date": "2026-12-11",
+   "pm25": 56.2,
    "category": "Unhealthy"
   }
  ],
  "observed": [
-  {
-   "city": "Lahore",
-   "date": "2026-11-24",
-   "pm25": 75.6
-  },
   {
    "city": "Lahore",
    "date": "2026-11-25",
@@ -160,9 +155,9 @@
    "pm25": 66.9
   },
   {
-   "city": "Peshawar",
-   "date": "2026-11-24",
-   "pm25": 59.7
+   "city": "Lahore",
+   "date": "2026-12-08",
+   "pm25": 76.0
   },
   {
    "city": "Peshawar",
@@ -230,9 +225,9 @@
    "pm25": 56.3
   },
   {
-   "city": "Islamabad",
-   "date": "2026-11-24",
-   "pm25": 54.4
+   "city": "Peshawar",
+   "date": "2026-12-08",
+   "pm25": 51.1
   },
   {
    "city": "Islamabad",
@@ -300,9 +295,9 @@
    "pm25": 44.2
   },
   {
-   "city": "Karachi",
-   "date": "2026-11-24",
-   "pm25": 48.9
+   "city": "Islamabad",
+   "date": "2026-12-08",
+   "pm25": 43.1
   },
   {
    "city": "Karachi",
@@ -368,6 +363,11 @@
    "city": "Karachi",
    "date": "2026-12-07",
    "pm25": 34.4
+  },
+  {
+   "city": "Karachi",
+   "date": "2026-12-08",
+   "pm25": 24.4
   }
  ]
 }
