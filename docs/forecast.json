@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16 01:35 PKT",
+ "generated_at": "2026-12-16 17:39 PKT",
  "issue_day": "2026-12-15",
  "trained_through": "2026-09-30",
  "forecasts": [
@@ -7,84 +7,84 @@
    "city": "Islamabad",
    "horizon": 1,
    "date": "2026-12-16",
-   "pm25": 58.1,
+   "pm25": 59.7,
    "category": "Unhealthy"
   },
   {
    "city": "Karachi",
    "horizon": 1,
    "date": "2026-12-16",
-   "pm25": 36.3,
-   "category": "Unhealthy for sensitive groups"
+   "pm25": 34.2,
+   "category": "Moderate"
   },
   {
    "city": "Lahore",
    "horizon": 1,
    "date": "2026-12-16",
-   "pm25": 107.6,
+   "pm25": 95.1,
    "category": "Unhealthy"
   },
   {
    "city": "Peshawar",
    "horizon": 1,
    "date": "2026-12-16",
-   "pm25": 59.2,
+   "pm25": 64.5,
    "category": "Unhealthy"
   },
   {
    "city": "Islamabad",
    "horizon": 2,
    "date": "2026-12-17",
-   "pm25": 61.0,
+   "pm25": 63.0,
    "category": "Unhealthy"
   },
   {
    "city": "Karachi",
    "horizon": 2,
    "date": "2026-12-17",
-   "pm25": 38.0,
+   "pm25": 35.5,
    "category": "Unhealthy for sensitive groups"
   },
   {
    "city": "Lahore",
    "horizon": 2,
    "date": "2026-12-17",
-   "pm25": 82.9,
+   "pm25": 72.7,
    "category": "Unhealthy"
   },
   {
    "city": "Peshawar",
    "horizon": 2,
    "date": "2026-12-17",
-   "pm25": 70.1,
+   "pm25": 68.6,
    "category": "Unhealthy"
   },
   {
    "city": "Islamabad",
    "horizon": 3,
    "date": "2026-12-18",
-   "pm25": 68.9,
+   "pm25": 65.9,
    "category": "Unhealthy"
   },
   {
    "city": "Karachi",
    "horizon": 3,
    "date": "2026-12-18",
-   "pm25": 38.1,
+   "pm25": 39.3,
    "category": "Unhealthy for sensitive groups"
   },
   {
    "city": "Lahore",
    "horizon": 3,
    "date": "2026-12-18",
-   "pm25": 86.8,
+   "pm25": 94.3,
    "category": "Unhealthy"
   },
   {
    "city": "Peshawar",
    "horizon": 3,
    "date": "2026-12-18",
-   "pm25": 76.3,
+   "pm25": 77.5,
    "category": "Unhealthy"
   }
  ],
@@ -157,7 +157,7 @@
   {
    "city": "Lahore",
    "date": "2026-12-15",
-   "pm25": 94.0
+   "pm25": 93.1
   },
   {
    "city": "Peshawar",
@@ -227,7 +227,7 @@
   {
    "city": "Peshawar",
    "date": "2026-12-15",
-   "pm25": 61.5
+   "pm25": 60.6
   },
   {
    "city": "Islamabad",
@@ -297,7 +297,7 @@
   {
    "city": "Islamabad",
    "date": "2026-12-15",
-   "pm25": 56.0
+   "pm25": 53.9
   },
   {
    "city": "Karachi",
@@ -367,7 +367,7 @@
   {
    "city": "Karachi",
    "date": "2026-12-15",
-   "pm25": 35.5
+   "pm25": 34.9
   }
  ]
 }
